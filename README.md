@@ -1,36 +1,33 @@
 
-## Hi there 👋, I’m Daniel Montes 💻
+### Hi, I'm Daniel Montes 👋
 
-Passionate and detail-oriented Frontend Developer with a strong expertise in designing and developing scalable, modular, and well-structured user interfaces. Proficient in Vue.js and Angular, leveraging modern frontend architectures to build high-performance applications
+**Full Stack & Frontend Engineer** with 4+ years of experience architecting, optimizing, and deploying scalable web and mobile applications in production.
 
-### 🔭 Currently Working On
-- Building and refining web applications using Vue.js, React, and Angular.
-- Developing robust backend solutions with PHP and Node.js.
-- Collaborating on open-source projects and contributing to the community.
+- 🚀 Currently focused on high-performance web architectures, SSR, and modern TypeScript ecosystems.
+- ⚡ Proven track record cutting initial JS payloads by ~50%, reducing LCP from 4s to <2s, and leading zero-downtime migrations.
+- 📱 Creator & maintainer of **[Mandaditoz](https://mandaditoz.com)** — an SSR local commerce directory and Android app (Capacitor) serving 470+ businesses.
 
-### 🌱 Learning and Growing
-- Currently studying at Platzi, focusing on full-stack development.
-- Enhancing my skills in modern front-end and backend frameworks.
-- Exploring advanced database management with MongoDB, MySQL, and SQL Server.
+---
 
+### 🛠️ Core Tech Stack
 
-### 🤝 Open to Collaboration
-- I'm eager to collaborate on projects that push the boundaries of technology.
-- If you have an exciting idea or need help with a project, feel free to reach out!
+- **Frontend:** TypeScript, JavaScript (ES6+), Vue 3, Nuxt 3, React, Next.js, Tailwind CSS, Alpine.js, Capacitor
+- **Backend & Search:** Node.js, Express, Go, REST APIs, GraphQL, Elasticsearch, Laravel
+- **Databases & Infra:** PostgreSQL, MySQL, MongoDB, Docker, Linux, CI/CD, Terraform, Cloudflare, Railway
 
-### 💬 Ask Me About
-- Full-stack development
-- Vue.js, Angular, Laravel
-- TailwindCss, Vuetify, Bootstrap, Quasar
-- Node.js
-- Javascript, Typescript
-- Git, GitHub, GitLab
-- Database management with MySQL, SQL Server
+---
 
-### 📫 How to Reach Me
-- [LinkedIn](linkedin.com/in/angel-daniel-montes-villarreal-28686a258)
-- [Portfolio](https://danideveloper11.github.io/my-portfolio/#/)
-- [Email](mailto:angel.montes0498@gmail.com)
+### 📌 Featured Production Work (Architecture & Case Studies)
 
-### ⚡ Fun Fact
-- When I'm not coding, I try to redirect my free time to activities for personal growth, such as reading books, listening to podcasts, and taking online courses. 
+*Note: Most of my commercial work lives in private repositories, but you can explore live deployments and architectural breakdowns below:*
+
+- **[Mandaditoz.com](https://mandaditoz.com)** — SSR web platform + Android app with faceted search, real-time business hours, WebView-compatible Google Auth, owner analytics dashboard, and automated WhatsApp outreach via `n8n`.
+- **Tequila Production Traceability Platform** — End-to-end digitization of agave-to-bottle workflows and regulatory metrics (°Brix, temperature) built with Nuxt 3, Express, and PostgreSQL.
+- **Enterprise Live-Search Engine (`mueblesamerica.mx`)** — Real-time Elasticsearch indexing and autocomplete UI built with Vue 3, Quasar, and Express.
+
+---
+
+### 📫 Connect with me
+- **Portfolio:** [danielmontes.com.mx](https://danielmontes.com.mx)
+- **LinkedIn:** [linkedin.com/in/daniel-montes](https://linkedin.com/in/daniel-montes)
+- **Email:** angel.montes0498@gmail.com
